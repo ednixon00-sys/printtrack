@@ -1,0 +1,17 @@
+{
+  "name": "PrintTrack",
+  "short_name": "PrintTrack",
+  "description": "Offset printing ERP — job tracking, inventory, and production workflows",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
